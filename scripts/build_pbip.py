@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the Power BI Project (PBIP) for OsloSchools (Statped Executive Showcase).
+Build the Power BI Project (PBIP) for OsloSchools.
 
 Generates:
   PowerBI/Report.SemanticModel/definition/
